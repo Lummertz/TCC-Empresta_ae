@@ -1,0 +1,3 @@
+pandas>=1.5
+openpyxl>=3.0
+# tkinter is included with standard Python on Windows
